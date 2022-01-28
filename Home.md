@@ -1,1 +1,1 @@
-This wiki will contain usage instructions for MEGU++ as well as general game information and reverse-engineering dumps/info.
+This wiki will contain usage instructions for MEGU++, a mod for the game [Marc Ecko's Getting Up](https://store.steampowered.com/app/260190/Marc_Ecks_Getting_Up_Contents_Under_Pressure/), as well as general game information and reverse-engineering dumps/info.
