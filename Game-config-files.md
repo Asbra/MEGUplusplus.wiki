@@ -3,7 +3,7 @@
 ## File explanation
 
 `map = m_rhapsody_shell`\
-The default level to launch into, for a list of level names see `Levels` folder or [List of Levels](wiki/Game-command-line#list-of-levels)
+The default level to launch into, for a list of level names see `Levels` folder or [List of Levels](Game-command-line#list-of-levels)
 
 `language = os`\
 Game language
