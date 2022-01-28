@@ -1,1 +1,1 @@
-Welcome to the MEGUplusplus wiki!
+This wiki will contain usage instructions for MEGU++ as well as general game information and reverse-engineering dumps/info.
