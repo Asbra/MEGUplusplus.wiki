@@ -4,6 +4,8 @@ To start the game directly into a level, rather than going through the main menu
 For example change your game shortcut to:
 `"C:\Steam\steamapps\common\Marc Ecko's Getting Up 2\_Bin\GettingUp.exe" map:"m03_hoo_whos_got_beef_3"`
 
+To modify your black book, see the page [Game Configuration Files](wiki/Game-config-files#specify-black-book-pieces)
+
 ### List of levels
 ```
 m00_civ_intro_1
