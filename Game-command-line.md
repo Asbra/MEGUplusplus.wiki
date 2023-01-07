@@ -1,3 +1,42 @@
+# Changing player character
+This is very buggy, crashes often, only really useful for a laugh.
+Create a new shortcut or just launch the game with the parameter `player:"<character name>"`
+
+For example change your game shortcut to:
+`"C:\Steam\steamapps\common\Marc Ecko's Getting Up 2\_Bin\GettingUp.exe" player:"whitemike"`
+To play as White Mike
+
+### List of playable characters
+```
+ConWorker              Construction worker
+Cope2                                          Crashes on start
+Dip                    Dip
+Dog                    Dog
+Gabe                   Gabe
+ManfredsArmy
+Janitor                Janitor
+Kry1                   Kry One
+MeatWorker             Meat packing worker
+OrangeGuardHeavy       CCK guard (rifle)
+OrangeGuardLight       CCK guard (baton)
+PoliceChief            Police Chief
+SecurityGuard          Security guard
+ShannaRay              Shanna Ray
+SilverGuardHeavy       Silver CCK guard (rifle)
+SilverGuardLight       Silver CCK guard (baton)
+Spleen                 Spleen
+Stake                  Stake
+VandalSquad            Vandal squad
+VandalSquadBoss                                Crashes on start
+VanR                   VanR goon
+VanRHeavy              Big VanR goon
+Welder                 Welder
+WhiteMike              White Mike
+WorkBum                Worker
+WWAHeavy
+```
+
+
 # Launching directly into a level
 To start the game directly into a level, rather than going through the main menu, create a new shortcut or just launch the game with the parameter `map:"<map name>"`
 
